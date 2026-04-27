@@ -1,0 +1,159 @@
+\documentclass[12pt, a4paper]{report}
+
+% --- Pacotes ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{indentfirst}
+% Hyperlinks: hide colored boxes around links in the PDF
+\usepackage[hidelinks]{hyperref}
+\usepackage{newtxtext,newtxmath}
+% ABNT bibliography support
+\usepackage{abntex2cite}
+
+\geometry{
+    top=3cm,
+    bottom=2cm,
+    left=3cm,
+    right=2cm
+}
+
+\onehalfspacing
+
+% ABNT paragraph rules: 1.25cm indent, no extra vertical space between paragraphs
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+% --- Metadados ---
+\title{
+    \large Instituto Federal do Sudeste de Minas Gerais - Campus Rio Pomba \\
+    \large Curso de Ciência da Computação \\
+    \vspace{4cm}
+    \LARGE \textbf{Arquitetura de Software B2B SaaS para\\Gerenciamento de Apicultura} \\
+    \vspace{2cm}
+}
+\author{Thales Henrique Alves Moreira}
+\date{Abril de 2026}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\newpage
+\tableofcontents
+\thispagestyle{empty}
+
+\newpage
+
+% ============================================================
+\chapter{Introdução}
+% ============================================================
+
+\section{Contextualização do Problema}
+
+ A apicultura brasileira é um setor de imensa relevância não só social, como também econômica.
+ Sendo o 11° maior produtor de mel \cite{gesec2022,portalAgronegocio2025}, o Brasil é responsável por aproximadamente 3,5 a 4\% da produção mundial \cite{gesec2022}, com destaques para estados como Rio Grande do Sul, Minas Gerais, Paraná e Santa Catarina \cite{abelha2022}.
+
+ Tendo em vista a importância desse setor, é possível perceber a falta de soluções tecnológicas voltadas 
+ para a grande produção das cooperativas apícolas \cite{sebraers2023,abelha2024}, nas quais enfrentam desafios direcionados à gestão não só
+ comercial, mas também à gestão de colmeias, apiários e ciclos produtivos \cite{lyncas2024,inovabee2025}.
+
+\section{Objetivo do Trabalho}
+
+ Portanto, o objetivo desse trabalho é o desenvolvimento de um sistema integrado 
+ B2B (Business to Business) SaaS (Software as a Service) Multitenant para o 
+ gerenciamento de cooperativas apícolas, utilizando tecnologias modernas como Computação em Nuvem,
+ System Design escalável, Cache e Mensageria (Redis) e AWS (Amazon Web Services) para infraestrutura.
+ 
+ Esse sistema tem como objetivo final entregar um sistema robusto, escalável e eficiente, 
+ capaz de atender às necessidades específicas do setor apícola, e também auxiliar na administração de processos
+ gerenciais, operacionais e comerciais, logo contribuindo para a otimização de processos já existentes com a utilização
+ de tecnologia de ponta.
+ 
+
+\section{Justificativa e Relevância do Projeto}
+ 
+ A necessidade dessa pesquisa surge da escassez de soluções tecnológicas específicas para a gestão cooperativa apícola,
+ o que demonstra uma possibilidade de inovação e impacto real nesse setor.
+ Com a implementação de um sistema B2B Saas Multitenant, é possível fornecer um sistema padronizado para várias empresas,
+ posto isso, otimizando recursos e melhorando a eficácia operacional das cooperativas apícolas.
+
+
+% ============================================================
+\chapter{Estado da Arte}
+% ============================================================
+
+\section{Análise de Sistemas Existentes}
+
+\section{Arquiteturas de Software para Sistemas SaaS}
+
+\section{Boas Práticas de Engenharia de Software}
+
+% ============================================================
+\chapter{Metodologia}
+% ============================================================
+
+\section{Definição da Arquitetura do Sistema}
+
+\section{Desenvolvimento do Backend (NestJS)}
+
+\section{Desenvolvimento do Frontend (React.js)}
+
+\section{Banco de Dados (PostgreSQL)}
+
+\section{CI/CD e Automação}
+\section{Infraestrutura e Serviços Cloud (Redis e AWS)}
+
+\subsection{Cache e Mensageria — Redis}
+% Tópicos sobre Redis (removido o texto detalhado a pedido)
+ 
+\subsection{Seleção de Recursos na AWS}
+
+% Tópicos sobre AWS (removido o texto detalhado a pedido)
+
+% ============================================================
+\chapter{Desenvolvimento}
+% ============================================================
+
+\section{Implementação da Arquitetura}
+
+\section{Modelagem de Dados e Entidades}
+
+\section{Descrição das Funcionalidades}
+
+\section{Testes Automatizados}
+
+\section{Deploy e Escalabilidade}
+
+% ============================================================
+\chapter{Resultados Esperados}
+% ============================================================
+
+\section{Metodologia de Validação}
+
+\section{Resultados Esperados e Impacto do Sistema}
+
+% ============================================================
+\chapter{Conclusão}
+% ============================================================
+
+\section{Resultados Obtidos}
+
+\section{Potencial para Escalabilidade e Futuras Melhorias}
+
+\section{Limitações e Oportunidades de Expansão}
+
+% ============================================================
+% ============================================================
+\chapter*{Referências Bibliográficas}
+\addcontentsline{toc}{chapter}{Referências Bibliográficas}
+% ============================================================
+
+\bibliographystyle{abntex2-alf}
+\bibliography{tcc}
+
+\end{document}
